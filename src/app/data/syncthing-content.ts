@@ -2,7 +2,7 @@ export const TAOBAO_PRODUCT_URL =
   'https://item.taobao.com/item.htm?ft=t&id=1102312750739&spm=a21dvs.23580594.0.0.3c3a645eczb0n2';
 
 export const TAOBAO_REMOTE_SERVICE_URL =
-  'https://item.taobao.com/item.htm?ft=t&id=1099110571619&spm=a21dvs.23580594.0.0.4fee2c1bp2gkzu';
+  'https://item.taobao.com/item.htm?ft=t&id=1103433013760&spm=a21dvs.23580594.0.0.3c3a645esGzSvA';
 
 export interface PlatformPairing {
   id: string;
